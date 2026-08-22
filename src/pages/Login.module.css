@@ -1,0 +1,122 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background: #0B0D10;
+}
+
+.brandPanel {
+  flex: 1.1;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #0E1114;
+  border-right: 1px solid #1D2024;
+}
+
+.titleContainer {
+    margin-bottom: 80px;
+}
+
+.mainTitle {
+  color: #F2F2F0;
+  font-size: 30px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.brandTitle {
+  color: #F2F2F0;
+  font-size: 42px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.brandSubtitle {
+  color: #8A8A86;
+  font-size: 26px;
+  line-height: 1.6;
+}
+
+.formPanel {
+  flex: 1;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.formWrapper {
+  max-width: 350px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.formTitle {
+  color: #F2F2F0;
+  font-size: 32px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.formSubtitle {
+  color: #8A8A86;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.label {
+  color: #9A9A96;
+  font-size: 16px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.input {
+  width: 100%;
+  background: #15181C;
+  border: 1px solid #21252B;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: #F2F2F0;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.input:focus-visible {
+    outline: #3FD69C solid 2px;
+}
+
+.submitButton {
+  width: 100%;
+  background: #3FD69C;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  color: #04342C;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submitButton:hover {
+  background: #04342C;
+  color: #3FD69C;
+}
+
+.registerLink {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #6E6E6A;
+}
+
+.registerLink a {
+  color: #8FE8C4;
+  text-decoration: none;
+}
